@@ -3,3 +3,4 @@
 ## * [Delhi Police FAQ](Delhi-Police-FAQ)
 ## * [Admin FAQ](Admin-FAQ)
 ## * [Insurance FAQ](Insurance-FAQ)
+## * [Smart City FAQ](Smart city-FAQ)
