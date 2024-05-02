@@ -8,13 +8,13 @@
 **A:** There is no limitation bar for images and videos.
 
 ### Q: Duration of data to be uploaded, number of records?
-**A:**  Max 10 min, depending on the size of the data  as well
+**A:**  Max 10 sec, depending on the size of the data available on smart city portal.
 
 ### Q: Can we edit/ delete entries once made?
 **A:** No edit or delete functionality is provided as of now.
 
 ### Q: How do we check the priority of data to work first?
-**A:** Recent data comes first by default, can select from the date range also.
+**A:** Recent data comes first by default, can select from the date range filter also.
 
 ### Q:How do you see how many unique LPs are uploaded from insurance vendors?
 **A:** Can see from the stats button, beside the search bar upper right corner.
